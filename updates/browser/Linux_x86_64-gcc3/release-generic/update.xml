@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<updates>
+  <update type="minor" displayVersion="1.25.1b" appVersion="1.25.1b" platformVersion="161.0.1" buildID="20261204042412">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.25.1b/linux.mar" hashFunction="sha512" hashValue="ce4aa2a3ee18fb02243726e8ac040e51df13b6e5712e1e46d1f89aafa60d9b70c7f708c4fc0725005ebe282507b40537e0a9ecfcf399ca3072c94015a5a10549" size="117858428"/>
+  </update>
+</updates>

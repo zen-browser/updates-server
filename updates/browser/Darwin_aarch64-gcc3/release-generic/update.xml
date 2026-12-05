@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<updates>
+  <update type="minor" displayVersion="1.25.1b" appVersion="1.25.1b" platformVersion="161.0.1" buildID="20261204042412">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.25.1b/macos.mar" hashFunction="sha512" hashValue="e37cb1ac74b1ac0dd5e6d4ca8b997cbd868ba88a2ee22c9ca6f9ddb36b74c21d1ac85ad2827cf0fbacd0784f536f7088b568d8e531ec985fb61cd26b50286678" size="172728112"/>
+  </update>
+</updates>
