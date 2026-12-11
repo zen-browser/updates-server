@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<updates>
+  <update type="minor" displayVersion="1.27t" appVersion="1.27t" platformVersion="162.0" buildID="20261211063104">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight-1/macos.mar" hashFunction="sha512" hashValue="cfb5709ed7d691983e5234bb7c1ad38c0cee64da7fa9aefa26167bcee11e96556cb3f11a654dd62183c638188901a7e4968a3ce6b43ffeccf6f85765f1c5a85b" size="175570286"/>
+  </update>
+</updates>
