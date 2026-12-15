@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.27t" appVersion="1.27t" platformVersion="162.0" buildID="20261213102109">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight/macos.mar" hashFunction="sha512" hashValue="8beaee6e26d178605c2afc787950ddae7593a79dcd8b50e858ab1771af962a60c1939886b4f3954fca09cff3275ba34ff2d553b01d95cb288d3c5558d35c798f" size="175573758"/>
+  <update type="minor" displayVersion="1.27t" appVersion="1.27t" platformVersion="162.0" buildID="20261215095406">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight/macos.mar" hashFunction="sha512" hashValue="c36f62ff4e4c18c543d933590f34e8760fcb985260b2ef7e7a313624e9a8b7540e5d4ed12cc1005a498d13e40d30bbce4337ed37ec2e134533ba57684582ea33" size="175550354"/>
   </update>
 </updates>
