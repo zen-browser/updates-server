@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.27t" appVersion="1.27t" platformVersion="162.0" buildID="20261215095406">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight/windows-arm64.mar" hashFunction="sha512" hashValue="71d6b4bfad9d4e6c80e796bd242370e7fa53ad8fcfa35085fa8fcfc8f6a796b22ec2260cfc3e282a5f1fff6a37c180e60de0ba19e4f50d0dd8d3cff94679c6c6" size="116186288"/>
+  <update type="minor" displayVersion="1.28t" appVersion="1.28t" platformVersion="162.0.1" buildID="20261216123539">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight/windows-arm64.mar" hashFunction="sha512" hashValue="bea6895d676a2665a3e7aaec5232a0669413767153ac17783c272ca8bc9e4d3178ba4a36f80feb96adf8018ae6cd69dbe670d19375e0f3496a80ba8bf0ffa4ac" size="116210104"/>
   </update>
 </updates>
