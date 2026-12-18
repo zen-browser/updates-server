@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.26b" appVersion="1.26b" platformVersion="162.0" buildID="20261210081844">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.26b/linux.mar" hashFunction="sha512" hashValue="ab3d56c61a6eb0d661b7dd0cc75f8356a5ea08798636d0028bc00f445f8044d3fa9436565ac72a61bdc7e6e7ea44183abb650d0b8ad5c06a2672ebcad8c9ab3a" size="119647740"/>
+  <update type="minor" displayVersion="1.27b" appVersion="1.27b" platformVersion="162.0.1" buildID="20261217071957">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.27b/linux.mar" hashFunction="sha512" hashValue="c58d504a1cd341a77e139f0f87f1ab1575c360c8f12d78c0a092953e63282e5a6a512cfb4531c10ac5bcc9b16d62542cb6554909fdc611f1662699609b55ed5c" size="119586912"/>
   </update>
 </updates>
