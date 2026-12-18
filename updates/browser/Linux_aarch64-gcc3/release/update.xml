@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.27b" appVersion="1.27b" platformVersion="162.0.1" buildID="20261217071957">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.27b/linux-aarch64.mar" hashFunction="sha512" hashValue="6d6e40b210c2c6f4041e85e54e0b8a09c8379829805b121e3932cdd63ddb974656e447763e65d4ab3e7ce55f71a1f7c1d5bd25bbcc10da5e452d8f180b946f61" size="105472724"/>
+  <update type="minor" displayVersion="1.26b" appVersion="1.26b" platformVersion="162.0" buildID="20261210081844">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.26b/linux-aarch64.mar" hashFunction="sha512" hashValue="dc10240ef058d54891bf03a8c40015a7118170178221dd38eb7d48e201c36d3de0c7ea0eced2f85de4f83e580e92f4b2a963fa6fbb3e4a8a0f0d93a6c760187e" size="105416792"/>
   </update>
 </updates>
