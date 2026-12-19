@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<updates>
+  <update type="minor" displayVersion="1.26b" appVersion="1.26b" platformVersion="162.0" buildID="20261210081844">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.26b/windows.mar" hashFunction="sha512" hashValue="27a566a05ea6bddf4755994a1561977c9c95b8d2c21ea89fcbf50993593b3ae501ea0df85c9321ac0099f8f6396526e71ddcdfb06f3530321a8a27e7d94d2313" size="131268788"/>
+  </update>
+</updates>
