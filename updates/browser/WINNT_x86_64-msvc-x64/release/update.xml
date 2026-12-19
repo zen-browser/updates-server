@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.26b" appVersion="1.26b" platformVersion="162.0" buildID="20261210081844">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.26b/windows.mar" hashFunction="sha512" hashValue="27a566a05ea6bddf4755994a1561977c9c95b8d2c21ea89fcbf50993593b3ae501ea0df85c9321ac0099f8f6396526e71ddcdfb06f3530321a8a27e7d94d2313" size="131268788"/>
+  <update type="minor" displayVersion="1.27.1b" appVersion="1.27.1b" platformVersion="162.0.1" buildID="20261219014157">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.27.1b/windows.mar" hashFunction="sha512" hashValue="0e5ff101c5b2232b299c22f3cd2a88189b5cd9512bfbaa2cc050efac4fd853efe0fca34283d82a9bb30f8d69825b4534aca09a4dfd49d6b341ff280298f33322" size="130961044"/>
   </update>
 </updates>
