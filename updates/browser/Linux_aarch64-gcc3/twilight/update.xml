@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.28t" appVersion="1.28t" platformVersion="162.0.1" buildID="20261219100252">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight/linux-aarch64.mar" hashFunction="sha512" hashValue="d77cc74367125bd39f59dfab77d13acb65305f5323b6b9b9a41bc8cd3457b46c44968996a91236b44392ad6513e3bad5922c0a884aec5f801cf009f68b68c39b" size="105467200"/>
+  <update type="minor" displayVersion="1.28t" appVersion="1.28t" platformVersion="162.0.1" buildID="20261221071616">
+    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/twilight/linux-aarch64.mar" hashFunction="sha512" hashValue="64b305ec27c08bcfa443211f682fe0a901c0d4c601b4270fce449381f0cc2fb47054b385e57422aa18ccfcf812617e36baa83df8e370bd0ebf614d0099c80ed4" size="105475040"/>
   </update>
 </updates>
