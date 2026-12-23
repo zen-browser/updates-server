@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.27.1b" appVersion="1.27.1b" platformVersion="162.0.1" buildID="20261219014157">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.27.1b/macos.mar" hashFunction="sha512" hashValue="e321dac42b90a557e9e4ac012b27c211d29df3431ee7d2a35fec9afa29ef31215462f4eeef106a27c3587857c91979a2ac64e3c827b19e73f5a8959905b75626" size="174913560"/>
+  <update type="minor" displayVersion="1.28b" appVersion="1.28b" platformVersion="162.0.2" buildID="20261222114315">
+    <patch type="complete" URL="https://downloads.zen-browser.app/release/1.28b/macos.mar" hashFunction="sha512" hashValue="bc8ad61e0920fde4a2b3a151617806c187055dbbefeaa0a2e8d6d39e17e871a42b66c5611224db60bf2a6f749d2ecc8a3776d251db220f7f4a3532108014280e" size="174987232"/>
   </update>
 </updates>

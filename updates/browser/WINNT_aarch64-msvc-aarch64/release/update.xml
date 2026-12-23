@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="1.27.1b" appVersion="1.27.1b" platformVersion="162.0.1" buildID="20261219014157">
-    <patch type="complete" URL="https://github.com/zen-browser/desktop/releases/download/1.27.1b/windows-arm64.mar" hashFunction="sha512" hashValue="34113665d408ae642685b09da2872e72650bd8d088ae29130f23abb226ce39f3e0c8ea84bec89b336537a2ea19c3cf214fb32bd310cfdffa9bb941e82fa1dbb0" size="116377316"/>
+  <update type="minor" displayVersion="1.28b" appVersion="1.28b" platformVersion="162.0.2" buildID="20261222114315">
+    <patch type="complete" URL="https://downloads.zen-browser.app/release/1.28b/windows-arm64.mar" hashFunction="sha512" hashValue="77a2b4f0264e8a6fae884d24a1ae3f237f0753fabe5edad5e33330264e2ad19334d98f38e920c254dd0e4b13338224be343e90a04852aef42c2471d9f7bda212" size="116410769"/>
   </update>
 </updates>
